@@ -1,0 +1,7 @@
+fault/
+__pycache__/
+*.pyc
+Assessing_Convolutional_Neural_Networks_Reliability_through_Statistical_Fault_Injections.pdf
+data/
+tables/
+figures/
